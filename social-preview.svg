@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title description">
+  <title id="title">HYOJIN LEE | UI/UX &amp; Web Designer</title>
+  <desc id="description">이효진 UI/UX 및 웹 디자이너 포트폴리오</desc>
+  <defs>
+    <linearGradient id="surface" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0f111a" />
+      <stop offset="1" stop-color="#242230" />
+    </linearGradient>
+    <linearGradient id="accent" x1="850" y1="80" x2="1110" y2="510" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#c4a8fa" />
+      <stop offset="1" stop-color="#574780" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#surface)" />
+  <circle cx="1006" cy="190" r="208" fill="url(#accent)" opacity=".78" />
+  <circle cx="1070" cy="460" r="184" fill="#ccccfa" opacity=".2" />
+  <path d="M838 84v462M838 315h252M1090 84v462" fill="none" stroke="#faf8fb" stroke-linecap="round" stroke-width="42" opacity=".92" />
+  <text x="92" y="188" fill="#c4a8fa" font-family="Arial, sans-serif" font-size="28" font-weight="700" letter-spacing="5">PORTFOLIO</text>
+  <text x="88" y="310" fill="#faf8fb" font-family="Arial, sans-serif" font-size="84" font-weight="700" letter-spacing="-3">HYOJIN LEE</text>
+  <text x="94" y="384" fill="#e8e8f2" font-family="Arial, sans-serif" font-size="40" font-weight="400">UI/UX &amp; Web Designer</text>
+  <text x="94" y="496" fill="#d6d6e0" font-family="Arial, sans-serif" font-size="26">UI/UX Design  ·  Web Design  ·  Publishing  ·  PPT Design</text>
+</svg>
